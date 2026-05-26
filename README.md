@@ -1,5 +1,5 @@
 # Task 2: Data Cleaning & Missing Value Handling
-## Data Analytics Internship
+## AI/ML Internship
 
 ## Objective
 To clean the Titanic dataset by handling missing values,
